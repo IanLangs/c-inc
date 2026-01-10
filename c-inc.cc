@@ -15,7 +15,7 @@ namespace fs = std::filesystem;
 
 // Variables por defecto
 std::string DEFAULT_URL = "https://ianlangs.github.io/cpkgs";
-std::string DEFAULT_DEST = "include";
+std::string DEFAULT_DEST = "/usr/local/include";
 
 // Función callback para libcurl
 size_t write_data(void* ptr, size_t size, size_t nmemb, void* stream) {
